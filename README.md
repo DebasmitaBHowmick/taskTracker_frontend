@@ -67,7 +67,7 @@ Authorization: Bearer <token>
 Protected routes use AuthContext and ProtectedRoute components.
 
 
-🧪 Running Tests
+## Running Tests
 npm test
 
 Tests include:
@@ -101,7 +101,7 @@ Status toggle with visual indicators
 
 Role-based UI (Admin view)
 
-🛠 Production Build
+ Production Build
 
 To build for production:
 
@@ -115,16 +115,3 @@ Your Debasmita Bhowmick
 
 
 ---
-
-#  This README Shows
-
-- Clear setup
-- Architecture awareness
-- Auth understanding
-- Clean folder structure
-- Testing awareness
-
-If you'd like, I can also give you:
-
-- A short 30-second explanation you can say in interview when present
-- Or a combined full-stack README version that looks very polished for submission
